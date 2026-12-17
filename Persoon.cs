@@ -31,6 +31,16 @@ namespace OpdrachtMauiKerstLijstje
                 return false;
             }
 
+            if (Geboortedatum > DateTime.Today)
+            {
+                return false;
+            }
+
+            if (Geboortedatum == default)
+            {
+                return false;
+            }
+
             return true;
         }
     }
