@@ -18,19 +18,28 @@
             <CollectionView ItemsSource="{Binding Geschenken}">
                 <CollectionView.ItemTemplate>
                     <DataTemplate>
-                        <VerticalStackLayout Padding="10" Spacing="5">
+                        <VerticalStackLayout Padding="10" Spacing="0" HorizontalOptions="Center">
 
                             <Label 
                                 Text="{Binding Titel}" 
+                                HorizontalTextAlignment="Center"
                                 FontSize="20"
                                 FontAttributes="Bold" />
 
-                            <Label Text="Omschrijving van het geschenk" />
+                            <Label Text="{Binding Omschrijving}"
+                                   HorizontalTextAlignment="Center" />
 
-                            <Label Text="Prijs: €25" />
+                            <Label Text="{Binding Prijs}"
+                                   HorizontalTextAlignment="Center" />
 
-                            <Label Text="Voor: Emma (23)" />
+                            <Label Text="{Binding Ontvanger.Voornaam}"
+                                   HorizontalTextAlignment="Center" />
 
+                            <Label Text="{Binding Ontvanger.Achternaam}"
+                                   HorizontalTextAlignment="Center" />
+
+                            <Label Text="{Binding Ontvanger.Leeftijd}"
+                                   HorizontalTextAlignment="Center" />
                         </VerticalStackLayout>
                     </DataTemplate>
                 </CollectionView.ItemTemplate>
