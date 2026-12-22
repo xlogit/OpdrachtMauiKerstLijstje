@@ -14,12 +14,25 @@ namespace OpdrachtMauiKerstLijstje.ViewModels
             Geschenken.Add(new Geschenk 
             {
                 Titel = "Shirt",
+                AfbeeldingURL = "kerstmisshirt.jpg",
                 Ontvanger = new Persoon
                 {
                     Voornaam = "Emma",
                     Achternaam = "Hollins",
                     Geboortedatum = new DateTime(2003, 5, 10)
                 }     
+            });
+
+            Geschenken.Add(new Geschenk
+            {
+                Titel = "Schoen",
+                AfbeeldingURL = "",
+                Ontvanger = new Persoon
+                {
+                    Voornaam = "Jake",
+                    Achternaam = "Hopkins",
+                    Geboortedatum = new DateTime(2006, 10, 15)
+                }
             });
         }
 

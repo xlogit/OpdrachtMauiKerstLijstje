@@ -1,46 +1,66 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="OpdrachtMauiKerstLijstje.MainPage">
+             x:Class="OpdrachtMauiKerstLijstje.MainPage"
+             BackgroundColor="{StaticResource PrimaryDark}">
+
 
     <ScrollView>
         <VerticalStackLayout>
             <Label 
-                Text="Mijn Kerstlijst"
+                Text="🎄 Mijn Kerstlijst 🎄"
                 FontSize="28"
                 FontAttributes="Bold"
+                TextColor="Red"
+                Padding="10"
                 HorizontalOptions="Center" />
 
             <Label
-                Text="Mijn Kerstgeschenken"
-                FontSize="18" />
+                Text="🎁 Mijn Kerstgeschenken 🎁"
+                FontSize="18"
+                TextColor="Red"
+                HorizontalTextAlignment="Center" />
 
             <CollectionView ItemsSource="{Binding Geschenken}">
                 <CollectionView.ItemTemplate>
                     <DataTemplate>
-                        <VerticalStackLayout Padding="10" Spacing="0" HorizontalOptions="Center">
+                        <Border Stroke="Red" StrokeThickness="5" Padding="15" Margin="10" StrokeShape="RoundRectangle 12">
+                            <VerticalStackLayout BackgroundColor="{StaticResource PrimaryDark}" Padding="10" Spacing="0" HorizontalOptions="Center" >
 
                             <Label 
-                                Text="{Binding Titel}" 
+                                Text="{Binding Titel, StringFormat='Titel: {0}'}"
+                                TextColor="Red"
                                 HorizontalTextAlignment="Center"
-                                FontSize="20"
+                                FontSize="18"
                                 FontAttributes="Bold" />
 
-                            <Label Text="{Binding Omschrijving}"
+                            <Label Text="{Binding Omschrijving, StringFormat='Omschrijving: {0}'}"
+                                   TextColor="Red"
                                    HorizontalTextAlignment="Center" />
 
-                            <Label Text="{Binding Prijs}"
+                            <Label Text="{Binding Prijs, StringFormat='Prijs: {0}'}"
+                                   TextColor="Red"
                                    HorizontalTextAlignment="Center" />
 
-                            <Label Text="{Binding Ontvanger.Voornaam}"
+                            <Label Text="{Binding Ontvanger.Voornaam, StringFormat='Voornaam: {0}'}"
+                                   TextColor="Red"
                                    HorizontalTextAlignment="Center" />
 
-                            <Label Text="{Binding Ontvanger.Achternaam}"
+                            <Label Text="{Binding Ontvanger.Achternaam, StringFormat='Achternaam: {0}'}"
+                                   TextColor="Red"
                                    HorizontalTextAlignment="Center" />
 
-                            <Label Text="{Binding Ontvanger.Leeftijd}"
+                            <Label Text="{Binding Ontvanger.Leeftijd, StringFormat='Leeftijd: {0}'}"
+                                   TextColor="Red"
                                    HorizontalTextAlignment="Center" />
-                        </VerticalStackLayout>
+
+                            <Image 
+                                  Source="{Binding AfbeeldingURL}"
+                                  HeightRequest="120"
+                                  Aspect="AspectFit" />
+
+                            </VerticalStackLayout>
+                        </Border>
                     </DataTemplate>
                 </CollectionView.ItemTemplate>
             </CollectionView>
