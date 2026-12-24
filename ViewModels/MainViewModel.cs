@@ -15,6 +15,7 @@ namespace OpdrachtMauiKerstLijstje.ViewModels
             {
                 Titel = "Shirt",
                 AfbeeldingURL = "kerstmisshirt.jpg",
+                Prijs = 10,
                 Ontvanger = new Persoon
                 {
                     Voornaam = "Emma",
@@ -27,6 +28,7 @@ namespace OpdrachtMauiKerstLijstje.ViewModels
             {
                 Titel = "Schoen",
                 AfbeeldingURL = "",
+                Prijs = 15,
                 Ontvanger = new Persoon
                 {
                     Voornaam = "Jake",
