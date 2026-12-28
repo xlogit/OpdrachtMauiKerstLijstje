@@ -12,20 +12,20 @@
 
         <Entry 
             Placeholder="Geef een titel op..." 
-            x:Name="TitelEntry" />
+            Text="{Binding Titel}" />
 
         <Entry
             Placeholder="Geef een prijs op..."
-            x:Name="PrijsEntry"
+            Text="{Binding Prijs}"
             Keyboard="Numeric" />
 
         <Editor 
             Placeholder="Geef een omschrijving op..."
-            x:Name="OmschrijvingEditor" />
+            Text="{Binding Omschrijving}" />
 
         <Entry
             Placeholder="Geef je URL op..."
-            x:Name="URLEntry" />
+            Text="{Binding AfbeeldingURL}" />
 
         <Picker
             Title="Kies een ontvanger..."
