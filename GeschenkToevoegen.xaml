@@ -29,7 +29,9 @@
 
         <Picker
             Title="Kies een ontvanger..."
-            x:Name="OntvangerPicker" />
+            SelectedItem="{Binding Ontvanger}"
+            ItemsSource="{Binding Personen}"
+            ItemDisplayBinding="{Binding Voornaam}"/>
 
         <Button
             Text="Opslaan"

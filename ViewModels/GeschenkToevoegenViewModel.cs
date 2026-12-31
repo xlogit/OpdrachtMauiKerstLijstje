@@ -2,12 +2,25 @@
 using System.Collections.Generic;
 using System.Text;
 using System.ComponentModel;
+using System.Collections.ObjectModel;
 
 namespace OpdrachtMauiKerstLijstje.ViewModels
 {
     public class GeschenkToevoegenViewModel : INotifyPropertyChanged
     {
         private string _titel = string.Empty;
+
+        public GeschenkToevoegenViewModel() 
+        {
+            Personen = new ObservableCollection<Persoon>();
+
+            Personen.Add(new Persoon
+            {
+                Voornaam = "Emma",
+                Achternaam = "Smith",
+                Geboortedatum = new DateTime(2003, 5, 10)
+            });
+        }
 
         public string Titel
         {
@@ -83,6 +96,6 @@ namespace OpdrachtMauiKerstLijstje.ViewModels
         }
 
         public event PropertyChangedEventHandler? PropertyChanged;
-
+        public ObservableCollection<Persoon> Personen { get; set; }
     }
 }
